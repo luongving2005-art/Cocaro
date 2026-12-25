@@ -1,0 +1,6 @@
+{
+  "name": "Trò Chơi Caro",
+  "description": "Chương trình mô phỏng trò chơi cờ caro chuyên nghiệp sử dụng thuật toán Minimax kết hợp cắt tỉa Alpha-Beta.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
